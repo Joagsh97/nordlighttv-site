@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support – NordLight</title>
+<meta name="description" content="Help with NordLight for iPhone and Apple TV: contact form and fixes for common problems.">
+<meta name="theme-color" content="#06121D">
+<link rel="canonical" href="https://nordlighttv.com/en/support.html">
+<link rel="alternate" hreflang="nb" href="https://nordlighttv.com/stotte.html">
+<link rel="alternate" hreflang="en" href="https://nordlighttv.com/en/support.html">
+<link rel="icon" type="image/png" href="../assets/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/app-icon-180.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="NordLight, home">
+    <img class="icon" src="../assets/logomark.png" alt="" width="39" height="24">
+    <img class="word" src="../assets/wordmark.png" alt="NordLight" width="108" height="22">
+  </a>
+  <nav class="nav" aria-label="Main menu">
+    <a class="hide-sm" href="index.html#features">Features</a>
+    <a class="hide-sm" href="index.html#apple-tv">Apple TV</a>
+    <a href="support.html" aria-current="page">Support</a>
+    <a class="hide-sm" href="privacy.html">Privacy</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Språk / Language">
+    <a href="../stotte.html" hreflang="nb" lang="nb"><svg viewBox="0 0 22 16" aria-hidden="true"><rect width="22" height="16" fill="#BA0C2F"/><path d="M6 0h4v16H6zM0 6h22v4H0z" fill="#fff"/><path d="M7 0h2v16H7zM0 7h22v2H0z" fill="#00205B"/></svg>NO</a>
+    <a href="support.html" hreflang="en" lang="en" aria-current="true"><svg viewBox="0 0 60 30" preserveAspectRatio="none" aria-hidden="true"><clipPath id="uk-t"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0 0l60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30M60 0L0 30" clip-path="url(#uk-t)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg>EN</a>
+  </div>
+</div></header>
+
+<main>
+<div class="page-hero">
+  <div class="aurora" aria-hidden="true"><span></span><i></i></div>
+  <div class="wrap">
+    <span class="eyebrow">Support</span>
+    <h1>How can we <span class="glow">help?</span></h1>
+    <p>Many answers are also in the app, under Innstillinger → Hjelp og feilsøking (Settings → Help and troubleshooting).</p>
+  </div>
+</div>
+
+<div class="wrap"><div class="prose">
+  <h2 id="contact-us">Send us a message</h2>
+  <p class="muted">Please include the app version (Innstillinger → Om NordLight, i.e. Settings → About NordLight), whether it's iPhone or Apple TV, and what you were doing. If it's about playback, we'll reply with how to send the log.</p>
+  <form class="contact card" id="contact" action="https://formspree.io/f/mjywynla" method="POST" data-sent="Thank you! Your message has been sent, and you'll get a reply by email." data-failed="The message wasn't sent. Please try again in a moment, or use «Hjelp og kontakt» (Help and contact) in the app." data-sending="Sending …">
+    <input type="hidden" name="_subject" value="NordLight: new message from the website">
+    <input type="hidden" name="språk" value="engelsk">
+    <div class="hp" aria-hidden="true"><label for="contact-gotcha">Leave this field empty</label><input type="text" id="contact-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+    <div class="row">
+      <div class="field"><label for="contact-name">Name</label><input type="text" id="contact-name" name="navn" maxlength="100" autocomplete="name"></div>
+      <div class="field"><label for="contact-email">Email <span class="req">(required)</span></label><input type="email" id="contact-email" name="email" required maxlength="200" autocomplete="email"></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="contact-topic">Topic</label>
+        <select id="contact-topic" name="gjelder">
+          <option>Question</option>
+          <option>Something isn't working</option>
+          <option>Wish or suggestion</option>
+          <option>Privacy</option>
+          <option>Other</option>
+        </select></div>
+      <div class="field"><label for="contact-device">Device</label>
+        <select id="contact-device" name="enhet">
+          <option>iPhone</option>
+          <option>Apple TV</option>
+          <option>Both</option>
+        </select></div>
+    </div>
+    <div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="melding" rows="6" maxlength="4000"></textarea></div>
+    <div class="actions"><button class="btn primary" type="submit">Send message</button><p class="form-status" role="status" aria-live="polite"></p></div>
+    <p class="fine">The message is sent through Formspree and stored by them in the USA. Read more under <a href="privacy.html#website">Privacy</a>. Never include passwords or playlist links in your message.</p>
+  </form>
+
+  <h2>Common problems</h2>
+  <p class="muted">The app is in Norwegian; the English menu names are given in brackets.</p>
+  <div class="faq" style="margin-top:8px">
+    <details><summary>The playlist won't load, or channels are missing</summary>
+      <p>Run «Spillelistesjekk» (Playlist check) under Innstillinger → Hjelp og feilsøking (Settings → Help and troubleshooting). It only reads a little data from the server and changes nothing.</p></details>
+    <details><summary>The TV guide is wrong or missing</summary>
+      <p>Run «Programguide-kobling» (Guide matching) to see which channels lack a guide or need to be matched. The guide can also be updated under Innstillinger → TV-guide (Settings → TV guide).</p></details>
+    <details><summary>Playback stutters or stops</summary>
+      <p>Try another player under Innstillinger → Avspilling (Settings → Playback). Many providers allow only one connection at a time, so stop playback on other devices. Turn on «Detaljert avspillingslogg» (Detailed playback log), play the same thing again and use «Del logg» (Share log) if you want to send us the log.</p></details>
+    <details><summary>The app crashed or froze</summary>
+      <p>Crash reports from iOS appear under «Diagnostikk fra iOS» (Diagnostics from iOS) the next time the app starts. Use «Del logg» (Share log) to send them.</p></details>
+    <details><summary>What I watch on iPhone doesn't show up on Apple TV</summary>
+      <p>Check that «iCloud-synkronisering» (iCloud sync) is turned on in both apps, and that both devices are signed in with the same Apple Account.</p></details>
+  </div>
+
+  <h2>What the log contains</h2>
+  <p>Only technical messages. Links, usernames, passwords and keys are never included, and the log is never sent automatically. You share it yourself, or attach it to a message from «Hjelp og kontakt» (Help and contact), if you want to.</p>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <a class="brand" href="index.html" aria-label="NordLight, home"><img class="icon" src="../assets/logomark.png" alt="" width="39" height="24"><img class="word" src="../assets/wordmark.png" alt="NordLight" width="108" height="22"></a>
+    <p class="disclaimer">NordLight is a media player and does not provide content. © 2026 NordLight.</p>
+  </div>
+  <nav class="links" aria-label="Footer menu">
+    <a href="index.html">Home</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="../stotte.html" hreflang="nb" lang="nb">Norsk</a>
+  </nav>
+</div></footer>
+<script src="../assets/site.js"></script>
+<script src="../assets/contact.js"></script>
+</body>
+</html>
